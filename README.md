@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Yasser
 
-<!--
-**Ylam11/Ylam11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final year Business Computing student at TU Dublin, graduating September 2027. I build Java backends and Python automation tools.
 
-Here are some ideas to get you started:
+## Experience
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Deloitte**, Technology Tax Consultant: built a Python tool that collects public tax filings, extracts the data and converts the currencies
+- **Fidelity International**, Asset Management Operations intern: built AI agents and a training tracker using Python, VBA and Power BI
+
+## Current project
+
+- [Lost in Dublin](https://github.com/Ylam11/LostInDublin-Final_Year_Project): lost and found web app with a QR code for every item, built with Java, Spring Boot and MySQL
+
+## Tools
+
+Java, Python, JavaScript, SQL, Spring Boot, JPA/Hibernate, MySQL, REST APIs, Git, Postman
+
+## Contact
+
+[LinkedIn](https://ie.linkedin.com/in/yasser-lamchaali-8073282b7) | [Email](mailto:yasserlamchaali@gmail.com)
