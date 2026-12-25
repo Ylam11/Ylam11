@@ -10,6 +10,7 @@ Final year Business Computing student at TU Dublin, graduating September 2027. I
 ## Current project
 
 - [Lost in Dublin](https://github.com/Ylam11/LostInDublin-Final_Year_Project): lost and found web app with a QR code for every item, built with Java, Spring Boot and MySQL
+- - [Lost in Dublin for Android](https://github.com/Ylam11/LostInDublin-Android): app for reporting found items, with a live Garda station map, built with Java, Firebase and Google Maps
 
 ## Tools
 
