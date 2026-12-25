@@ -19,4 +19,4 @@ Java, Python, JavaScript, SQL, Spring Boot, JPA/Hibernate, MySQL, REST APIs, Git
 
 ## Contact
 
-[LinkedIn](https://ie.linkedin.com/in/yasser-lamchaali-8073282b7) | [Email](mailto:yasserlamchaali@gmail.com) :yasserlamchaali@gmail.com
+[LinkedIn](https://ie.linkedin.com/in/yasser-lamchaali-8073282b7) | [Email](mailto:yasserlamchaali@gmail.com) - yasserlamchaali@gmail.com
